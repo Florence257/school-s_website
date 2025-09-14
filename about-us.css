@@ -1,0 +1,192 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    background-blend-mode: darken;
+    background: url("./images/scene-with-business-person-working-futuristic-office-job.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+     right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+nav{
+    background: linear-gradient(rgba(0,0,0,0.7));
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    padding: 1rem;
+}
+nav h1{
+    color: #DCAE96;
+    
+}
+.new{
+    display:none;
+}
+nav h1{
+    color: #DCAE96;
+    
+}
+.nav-image{
+    display: none;
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1.5rem;
+    gap: 50px;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.main-div{
+    display: flex;
+height: 100%;
+align-items: center;
+justify-content: center;
+   gap: 30px;
+   margin-top: 3rem;
+   margin:0 auto;
+   width: 60%;
+ color: white;
+}
+.first-div{
+    margin: 4rem auto;
+align-items: center;
+border-radius: 1rem;
+width: 33.3%;
+height: 70%;
+background-color: rgba(31, 29, 28, 0.7) ;
+padding: 1rem;
+ 
+}
+.first-div img{
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+}
+.first-div h1{
+    text-align: center;
+    padding: .5rem;
+}
+.first-div p{
+    padding: .6rem;
+}
+.first-div ol,ul{
+    padding: .6rem;
+}
+a{
+    text-align: center;
+}
+a.btn{
+    display: block;
+    text-decoration: none;
+    background-color: rgba(0,0,0,1);
+    color: white;
+    padding: .4rem;
+    border-radius: .4rem;
+    width: 7rem;
+    margin: .8rem auto;
+}
+a.btn:hover{
+background-color: chocolate;
+color: grey ;
+border-radius: .8rem;
+}
+
+@media (min-width:320px) and (max-width:768px) {
+    body{
+    min-height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+     right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+nav{
+    display: none;
+}
+.nav-image{
+    display: block;
+    margin-top: 2rem;
+    margin-left: auto;
+}
+nav ul{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column-reverse;
+    text-align: center;
+    background: azure;
+    gap: 0;
+}
+nav ul li{
+    padding: 15px;
+}
+.main-div{
+    flex-direction: column-reverse;
+   margin: 0 auto;
+   justify-content: center;
+   align-items: center;
+}
+.mobile-nav{
+    display: flex;
+align-items: center;
+    justify-content: space-around;
+    position: relative;
+}
+.mobile-nav{
+    display: flex;
+align-items: center;
+    justify-content: space-around;
+    position: relative;
+    background: linear-gradient(rgba(2, 2, 50, 0.7));
+    padding: 1rem;
+}
+.mobile-nav h1{
+    font-size: larger;
+    margin: 0 auto;
+}
+.mobile-nav img{
+    margin: 0 auto;
+    display: block;
+}
+.new{
+    display: block;
+    color: #DCAE96;
+    margin-left: 1rem;
+    font-size: small;
+    
+}
+.first-div img{
+    width: 60%;
+    height: 30%;
+}
+.first-div{
+width: 100%;
+
+background-color: rgba(17, 17, 18, 0.5) ;
+padding: .7rem;
+animation: none;
+}
+.first-div p, .first-div ul li{
+    padding: 0.7rem;
+}
+}

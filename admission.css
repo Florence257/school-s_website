@@ -1,0 +1,195 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+body{
+background: linear-gradient(rgba(0,0,0,9)) ;
+}
+nav{
+    background: linear-gradient(rgba(100,100,100,0.4));
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    padding: .7rem;
+}
+nav .h1{
+    color: #DCAE96;
+    margin: 0;
+    animation: none;
+    
+}
+.new{
+    display: none;
+}
+
+nav h1{
+    color: #DCAE96;
+    
+}
+nav ul{
+    display: flex;
+    padding: 1.5rem;
+    justify-content: space-evenly;
+    gap: 50px;
+   
+}
+nav ul li{
+    list-style: none;
+
+}
+span{
+    color: crimson;
+
+}
+nav ul li a{
+    text-decoration: none;
+     color: white;
+}
+h1{
+    text-align: center;
+    animation: real 5s infinite;
+    margin-top: 2rem;
+}
+@keyframes real{
+    0%{
+        opacity: 3;
+        color: azure;
+    }
+    50%{
+        opacity: 1;
+        color: brown;
+    }
+    100%{
+        opacity: 0;
+        color: grey;
+    }
+
+}
+.main-container{
+    padding: 2rem;
+    background: linear-gradient(rgba(100,100,100,0.4));
+    width: 55%;
+    margin: 2.7rem auto;
+    color: white;
+}
+input,
+select{
+    background: #ccc;
+    width: 100%;
+    margin: 0.7rem 0;
+    padding: 0.5rem;
+    outline: none;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
+.name_container{
+    display: flex;
+    gap: 1rem;
+}
+.name{
+    flex: 1;
+}
+.second-div{
+    display: flex;
+    gap: 1rem;
+}
+.mid{
+    flex: 1;
+}
+.first-div{
+    display: flex;
+    gap:1rem;
+}
+.third-div{
+    flex:1;
+}
+button{
+    border-radius: 5px;
+    border: none;
+    padding: .6rem;
+    display: block;
+    margin: 1rem auto;
+}
+button:hover{
+    background-color: black;
+    color: crimson;
+    border-radius: 5px;
+    cursor: grab;
+
+}
+img{
+    display: none;
+}
+@media (min-width:320px) and (max-width: 768px){
+    nav{
+        display: none;
+    }
+    nav ul{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column-reverse;
+    text-align: center;
+    background: azure;
+    gap: 0;
+}
+nav ul li{
+    padding: 15px;
+}
+   
+ .mobile-nav{
+    display: flex;
+align-items: center;
+    justify-content: space-around;
+    position: relative;
+    background: linear-gradient(rgba(47, 47, 82, 0.6));
+    padding: 1rem;
+}
+.mobile-nav h1{
+    font-size: large;
+    margin: 0 auto;
+    animation: none;
+}
+.mobile-nav img{
+    margin: 0 auto;
+    display: block;
+}
+.new{
+    display: block;
+    color: #DCAE96;
+    margin-left: 1rem;
+    font-size: small;
+}
+
+
+    input,
+select{
+    background: white;
+}
+    .main-container{
+    padding: 1rem;
+    width: 75%;
+    margin: 3.7rem auto;
+    background:linear-gradient(rgba(97, 105, 105, 0.5))
+}
+.name_container{
+     flex-direction: column;
+}
+.second-div{
+    flex-direction: column;
+}
+.first-div{
+    flex-direction: column;
+}
+button:hover{
+    padding: .8rem;
+    background-color: teal;
+    color: grey;
+    border-radius: 5px;
+}
+}
+
